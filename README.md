@@ -7,6 +7,7 @@ evidenced, and never presenting an inference as a confirmed exploit chain.
 
 **Stack:** Python 3.10+ · FastAPI · SQLAlchemy 2 + Alembic · PostgreSQL · Redis (RQ workers, cache, shared rate limits) ·
 NetworkX · Docker Compose · pytest
+![Discovered attack path example](docs/images/graph.png)
 
 > **Scope.** VulnCorrelator analyses *imported* scanner reports and *explicitly supplied* infrastructure facts. It never
 > scans, exploits, or sends payloads anywhere, and its threat-intel clients only read public feeds (CISA KEV, FIRST EPSS, NVD).
