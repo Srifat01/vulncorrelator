@@ -4,6 +4,7 @@ An evidence-driven vulnerability intelligence and attack-path analysis service. 
 which *asset* each finding belongs to, enriches findings with attributable threat intelligence, builds a typed
 infrastructure graph, and discovers **constrained, explainable attack paths** - always saying how well each link is
 evidenced, and never presenting an inference as a confirmed exploit chain.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24658008.svg)](https://doi.org/10.5281/zenodo.24658008)
 
 **Stack:** Python 3.10+ · FastAPI · SQLAlchemy 2 + Alembic · PostgreSQL · Redis (RQ workers, cache, shared rate limits) ·
 NetworkX · Docker Compose · pytest
