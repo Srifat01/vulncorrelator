@@ -7,3 +7,4 @@ __pycache__/
 .env
 evaluation/results/ci.json
 dump.rdb
+venv/
