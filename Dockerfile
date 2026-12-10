@@ -12,6 +12,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app ./app
 COPY alembic ./alembic
 COPY alembic.ini .
+COPY start.sh .
 COPY samples ./samples
 COPY evaluation ./evaluation
 
