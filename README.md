@@ -1,5 +1,8 @@
 # VulnCorrelator
 
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-2ea44f?style=for-the-badge)](https://vulncorrelator.onrender.com/)
+
+
 An evidence-driven vulnerability intelligence and attack-path analysis service. It ingests scanner output, resolves
 which *asset* each finding belongs to, enriches findings with attributable threat intelligence, builds a typed
 infrastructure graph, and discovers **constrained, explainable attack paths** - always saying how well each link is
