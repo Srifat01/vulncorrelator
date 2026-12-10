@@ -8,8 +8,9 @@ Usage:
 import json
 import re
 import sys
-import networkx as nx
+
 import matplotlib.pyplot as plt
+import networkx as nx
 
 
 def short_name(asset_str):
