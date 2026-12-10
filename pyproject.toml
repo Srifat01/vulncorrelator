@@ -2,7 +2,8 @@
 name = "vulncorrelator"
 version = "1.0.0"
 requires-python = ">=3.10"
-
+[tool.vercel]
+entrypoint = "app.main:app"
 [tool.ruff]
 line-length = 120
 target-version = "py310"

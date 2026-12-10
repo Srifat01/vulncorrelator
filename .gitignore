@@ -8,3 +8,4 @@ __pycache__/
 evaluation/results/ci.json
 dump.rdb
 venv/
+vulncorrelator-vercel-ready.zip

@@ -2,6 +2,7 @@ import logging
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy import text
 
 from app import database
@@ -32,6 +33,9 @@ app.include_router(routes_assets.router)
 app.include_router(routes_analysis.router)
 for _r in (routes_paths, routes_graph, routes_network, routes_risk, routes_admin, routes_intel):
     app.include_router(_r.router)
+
+# Serves the (previously unwired) dashboard UI at /dashboard, e.g. yourapp.vercel.app/dashboard
+app.mount("/dashboard", StaticFiles(directory="app/static/dashboard", html=True), name="dashboard")
 
 
 @app.get("/health", tags=["meta"])
