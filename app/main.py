@@ -1,7 +1,7 @@
 import logging
 
 from fastapi import FastAPI, Request
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import text
 
@@ -34,8 +34,14 @@ app.include_router(routes_analysis.router)
 for _r in (routes_paths, routes_graph, routes_network, routes_risk, routes_admin, routes_intel):
     app.include_router(_r.router)
 
-# Serves the (previously unwired) dashboard UI at /dashboard, e.g. yourapp.vercel.app/dashboard
+# Serves the dashboard UI at /dashboard.
 app.mount("/dashboard", StaticFiles(directory="app/static/dashboard", html=True), name="dashboard")
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    """Send visitors from the site root directly to the dashboard."""
+    return RedirectResponse(url="/dashboard/", status_code=307)
 
 
 @app.get("/health", tags=["meta"])
